@@ -216,8 +216,8 @@ def explore_external_papers(topic):
     return output
   
 #
-        if paper_name not in self.parsed_papers:
-            return "Paper not found."
+     if paper_name not in self.parsed_papers:
+        return "Paper not found."
         output = []
         sections = self.parsed_papers[paper_name]
         for sec in target_sections:
