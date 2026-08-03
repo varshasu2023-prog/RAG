@@ -221,8 +221,8 @@ def explore_external_papers(topic):
         sections = self.parsed_papers[paper_name]
         for sec in target_sections:
             if sec in sections:
-                output.append(f"### {sec}\n{sections[sec]}") 5. RAG & GROQ ENGINE
-# ==============================================================================
+                output.append(f"### {sec}\n{sections[sec]}") 
+
 class PaperAnalysisRAG:
     def __init__(self, groq_bec_api_key: str):
         self.llm = ChatGroq(
